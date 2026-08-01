@@ -1,16 +1,18 @@
 class ArkShell < Formula
   desc "Interactive shell blending bash, zsh, fish, and nushell ideas, in C++20"
   homepage "https://github.com/Eclipser9-20/Ark-shell"
-  url "https://github.com/Eclipser9-20/Ark-shell/archive/refs/tags/v0.6.5.tar.gz"
-  sha256 "4482f075846ba58109d2c4afc481e4775fa30a27489db345079f7d41dbd84f0c"
+  url "https://github.com/Eclipser9-20/Ark-shell/archive/refs/tags/v0.6.6.tar.gz"
+  sha256 "7129e28d58349676311f793375af5273c40aba6822fd2e00b5a1e1f2b575610b"
   license "MIT"
   head "https://github.com/Eclipser9-20/Ark-shell.git", branch: "main"
 
   def install
+    # `make` builds both ark and the bundled pistin editor.
     system "make"
     bin.install "ark"
-    bin.install "pistin" # bundled editor (ark-settings opens it)
+    bin.install "pistin"
     bin.install "assh"
+    bin.install_symlink "ark" => "arky" # editor front-end (argv[0] dispatch)
   end
 
   def caveats
