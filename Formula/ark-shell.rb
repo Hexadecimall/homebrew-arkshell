@@ -1,8 +1,8 @@
 class ArkShell < Formula
   desc "Interactive shell blending bash, zsh, fish, and nushell ideas, in C++20"
   homepage "https://github.com/Eclipser9-20/Ark-shell"
-  url "https://github.com/Eclipser9-20/Ark-shell/archive/refs/tags/v0.7.2.tar.gz"
-  sha256 "ec8c30137d2f6b0d239e01d162d11db45d7e54eab2df45047498ee3190d0431f"
+  url "https://github.com/Eclipser9-20/Ark-shell/archive/refs/tags/v0.7.3.tar.gz"
+  sha256 "4500d04b0328bcd12a9c979c43dc91f42b2fe9b32e6d55002bda86cb2dbbbb43"
   license "MIT"
   head "https://github.com/Eclipser9-20/Ark-shell.git", branch: "main"
 
