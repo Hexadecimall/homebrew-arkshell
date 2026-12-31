@@ -1,24 +1,30 @@
-# homebrew-ark
+# homebrew-arkshell
 
-A [Homebrew](https://brew.sh) tap for **[ark](https://github.com/Eclipser9-20/Ark-shell)** — a from-scratch interactive shell written in C++20.
+A [Homebrew](https://brew.sh) tap for **[arkshell](https://github.com/Hexadecimall/arkshell)** (`ark`) — a from-scratch interactive shell written in C++20.
 
 ## Install
 
 ```sh
-brew install eclipser9-20/ark-shell/ark-shell
+brew install hexadecimall/arkshell/arkshell
 ```
 
 Or tap first, then install:
 
 ```sh
-brew tap eclipser9-20/ark-shell
-brew install ark-shell
+brew tap hexadecimall/arkshell
+brew install arkshell
+```
+
+`ark-shell` is preserved as an alias:
+
+```sh
+brew install hexadecimall/arkshell/ark-shell
 ```
 
 Build the latest development version instead of the newest release:
 
 ```sh
-brew install --HEAD eclipser9-20/ark-shell/ark-shell
+brew install --HEAD hexadecimall/arkshell/arkshell
 ```
 
 ## Use ark as your login shell
