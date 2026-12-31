@@ -7,12 +7,9 @@ class Arkshell < Formula
   head "https://github.com/Hexadecimall/arkshell.git", branch: "main"
 
   def install
-    # `make` builds both ark and the bundled pistin editor.
     system "make"
     bin.install "ark"
-    bin.install "pistin"
     bin.install "assh"
-    bin.install_symlink "ark" => "arky" # editor front-end (argv[0] dispatch)
   end
 
   def caveats
